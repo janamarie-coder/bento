@@ -1,0 +1,270 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+:root {
+  --primary-purple: #7650dc;
+  --primary-black: #121212;
+  --primary-white: #ffffff;
+  --primary-yellow: #f9eee1;
+  --primary-green: #4c7031;
+  --secondary-purple: #dacffc;
+  --secondary-yellow: #ffcb6b;
+  --radius: 10px;
+}
+
+body {
+  font-family: DM Sans;
+  background-color: lightgrey;
+  margin: 1rem;
+}
+
+h1 {
+  font-weight: 500;
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-weight: 500;
+  font-size: 2rem;
+}
+
+h3 {
+  font-weight: 500;
+  font-size: 3rem;
+}
+p {
+  font-size: 1.125rem;
+  font-weight: 400;
+  padding: 1rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card1 {
+  background-color: var(--primary-purple);
+  color: var(--primary-white);
+  padding: 1rem 2.5rem 1rem;
+  margin: 0;
+  border-radius: var(--radius);
+  text-align: center;
+  font-weight: 400;
+}
+
+.yellow {
+  color: var(--secondary-yellow);
+}
+
+.italic {
+  font-style: italic;
+}
+
+.stars {
+  width: 200px;
+  display: block;
+  margin: 0 auto;
+}
+
+.card2 {
+  background-color: var(--primary-white);
+  padding: 1rem 1rem 0;
+  border-radius: var(--radius);
+}
+
+.card3 {
+  background-color: var(--secondary-yellow);
+  padding: 0 5rem 0 1rem;
+  border-radius: var(--radius);
+}
+
+.august {
+  width: 280px;
+}
+
+.card4 {
+  background-color: var(--secondary-purple);
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card5 {
+  background-color: var(--primary-purple);
+  color: var(--primary-white);
+  padding: 1rem 5rem 0 5rem;
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.growth {
+  width: 300px;
+  display: block;
+  margin-bottom: 3rem;
+}
+
+.card6 {
+  background-color: var(--primary-white);
+  border-radius: var(--radius);
+}
+
+.card6 p,
+.card6 h3,
+.card6 img {
+  margin: 1rem;
+  padding: 0 1rem;
+}
+
+.memojis {
+  width: 150px;
+}
+
+.card7 {
+  background-color: var(--primary-yellow);
+  padding: 0.5rem 2rem 2rem 2rem;
+  border-radius: var(--radius);
+  text-align: start;
+}
+
+.card7 h2,
+.card7 img {
+  margin: 1rem;
+}
+
+.purple {
+  color: var(--primary-purple);
+  font-style: italic;
+}
+
+.post {
+  width: 200px;
+}
+
+.card8 {
+  background-color: var(--secondary-yellow);
+  padding: 0.5rem 2rem 2rem 3rem;
+  border-radius: 10px;
+}
+
+.AI {
+  width: 250px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem 1rem;
+}
+
+@media (min-width: 700px) {
+  .card-container {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    line-height: 1;
+  }
+  .card1 {
+    grid-column: 2/4;
+    grid-row: 1/5;
+  }
+  .card7 {
+    grid-column: 1;
+    grid-row: 1/6;
+    padding: 1rem;
+    padding-top: 4rem;
+  }
+  .card7 h2 {
+    margin: 1rem;
+    padding: 0;
+    font-size: 2.5rem;
+    font-weight: 500;
+    color: #121212;
+  }
+  .card4 {
+    grid-column: 4;
+    grid-row: 1/7;
+    padding: 1rem;
+    padding-right: 0;
+    overflow: hidden;
+  }
+  .card4 h2,
+  .card4 p {
+    text-align: start;
+  }
+  .card4 img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    object-position: left;
+  }
+  .card2 {
+    grid-column: 2;
+    grid-row: 5/7;
+    padding: 1rem 0 0 2rem;
+    overflow: hidden;
+  }
+  .card2 img {
+    height: 65px;
+    object-fit: cover;
+    object-position: left;
+  }
+  .card3 {
+    grid-column: 3;
+    grid-row: 5/7;
+    padding: 1rem 3rem 0 1.5rem;
+    overflow: hidden;
+  }
+  .card3 img {
+    width: 180px;
+  }
+  .card8 {
+    grid-column: 1;
+    grid-row: 6/10;
+    padding: 0 1rem 2rem 1rem;
+  }
+  .card8 img {
+    padding-top: 2rem;
+  }
+  .card8 h2 {
+    padding-right: 2rem;
+  }
+  .card6 {
+    grid-column: 2;
+    grid-row: 7/10;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    flex-flow: row wrap;
+  }
+  .card6 h3 {
+    font-size: 4rem;
+  }
+  .card6 h3,
+  .card6 p {
+    padding: 0;
+    padding-bottom: 1rem;
+    margin: 1rem auto;
+  }
+  .card6 img {
+    width: 200px;
+    
+/*     text-align: center; */
+/*     object-fit: cover; */
+/*     object-position: center; */
+  }
+  .card5 {
+    grid-column: 3 / 5;
+    grid-row: 7/10;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 1rem;
+  }
+  .card5 h2 {
+    text-align: left;
+    padding-top: 3rem;
+  }
+  .card5 img {
+    width: 250px;
+    padding-top: 1rem;
+  }
+}
